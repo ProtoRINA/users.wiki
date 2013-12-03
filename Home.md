@@ -48,6 +48,6 @@ The ProtoRINA code can be found [here](http://csr.bu.edu/rina/protorina/download
 <a name="SectionContact"/>
 ## Contact
 
-* For supports and general questions about ProtoRINA, please contact the ProtoRINA team at protorina-developers@cs.bu.edu. 
+* For support and general questions about ProtoRINA, please contact the ProtoRINA team at protorina-developers@cs.bu.edu. 
 
-* You are welcome to subscribe to [ProtoRINA users mailing list](http://cs-mailman.bu.edu/mailman/listinfo/protorina-users). Ideas and problems can be shared and discussed here.  Announcements and news of ProtoRINA will also be sent over this mailing list.
+* You are welcome to subscribe to [ProtoRINA users mailing list](http://cs-mailman.bu.edu/mailman/listinfo/protorina-users). Ideas and experiences can be shared and discussed here.  Announcements and news of ProtoRINA will also be sent to this mailing list.
