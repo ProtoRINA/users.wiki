@@ -3,8 +3,10 @@ Table of Contents |
 [ProtoRINA Version 1.0](#Section0) | 
 [RINA Overview](#SectionRINAOverview) |
 [ProtoRINA Overview](#SectionOverview) | 
+[Publications](#SectionPublications)  |
 [Guide on Using ProtoRINA](#SectionGuide) | 
 [Download](#SectionDownload)  |
+[People](#SectionContact)  |
 [Contact](#SectionContact) | 
 
 <a name="Section0"/>
@@ -17,8 +19,15 @@ RINA is a clean-slate internet architecture that builds on a very basic premise,
 
 <a name="SectionOverview"/>
 ## ProtoRINA Overview
- ProtoRINA enables the design and development of new protocols and applications, and also serves as a teaching tool for networking and distributed system graduate and undergraduate classes. ProtoRINA is tested on our Boston University campus network, and cross-debugged with two other RINA prototypes ([TRIA](http://www.trianetworksystems.com/triawww/TRIANetworkSystems.html) and [IRATI](http://irati.eu/)). Also ProtoRINA is tested over the [GENI](http://www.geni.net/) testbed. Next we will run ProtoRINA over the GENI testbed, to enable researchers and educators to opt-in and benefit from the RINA architecture. More components are continually being added. See [ProtoRINA website](http://csr.bu.edu/rina/protorina) for more details.
+ ProtoRINA enables the design and development of new protocols and applications, and also serves as a teaching tool for networking and distributed system graduate and undergraduate classes. ProtoRINA is tested on our Boston University campus network, and cross-debugged with two other RINA prototypes ([TRIA](http://www.trianetworksystems.com/triawww/TRIANetworkSystems.html) and [IRATI](http://irati.eu/)). Also ProtoRINA is tested over the [GENI](http://www.geni.net/) testbed. Next we will run ProtoRINA over the GENI testbed, to enable researchers and educators to opt-in and benefit from the RINA architecture. More components are continually being added. 
 
+<a name="SectionPublications"/>
+## Publications 
+* Yuefeng Wang, Flavio Esposito, and Ibrahim Matta. “Demonstrating RINA using the GENI  Testbed”. The Second GENI Research and Educational Experiment Workshop (GREE 2013), Salt Lake City, UT, March 2013. <a href="http://csr.bu.edu/rina/papers/GREE2013.pdf">[PDF]</a>
+
+* Flavio Esposito, Yuefeng Wang, Ibrahim Matta, and John Day. “Dynamic Layer Instantiation as a Service”. Demo at the 10th USENIX Symposium on Networked Systems Design and Implementation (NSDI 2013). Lombard, IL, April 2013. <a href="http://csr.bu.edu/rina/papers/NSDI2013.pdf">[PDF]</a> 
+
+* Yuefeng Wang, Flavio Esposito, Ibrahim Matta and John Day. "Recursive InterNetworking Architecture (RINA) Boston University Prototype Programming Manual". Technical Report BUCS-TR-2013-013, Boston University, 2013. <a href="http://csr.bu.edu/rina/papers/BUCS-TR-2013-013.pdf">[PDF]</a>
 
 <a name="SectionGuide"/>
 ## Guide on Using ProtoRINA 
@@ -27,6 +36,14 @@ The ProtoRINA manual can be found [here](http://csr.bu.edu/rina/papers/BUCS-TR-2
 <a name="SectionDownload"/>
 ## Download 
 The ProtoRINA code can be found [here](http://csr.bu.edu/rina/protorina/download.html).
+
+
+<a name="SectionPeople"/>
+## People 
+* <a href="http://cs-people.bu.edu/wyf/">Yuefeng Wang</a>
+* <a href="http://www.cs.bu.edu/fac/matta/">Ibrahim Matta</a>
+* <a href="http://cs-people.bu.edu/flavio/">Flavio Esposito</a>
+* <a href="http://en.wikipedia.org/wiki/John_Day_(computer_scientist)">John Day</a> 
 
 <a name="SectionContact"/>
 ## Contact
