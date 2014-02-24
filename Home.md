@@ -19,7 +19,7 @@ RINA is a clean-slate internet architecture that builds on a very basic premise,
 
 <a name="SectionOverview"/>
 ## ProtoRINA Overview
- ProtoRINA enables the design and development of new protocols and applications, and also serves as a teaching tool for networking and distributed system graduate and undergraduate classes. ProtoRINA is tested on our Boston University campus network, and cross-debugged with two other RINA prototypes ([TRIA](http://www.trianetworksystems.com/triawww/TRIANetworkSystems.html) and [IRATI](http://irati.eu/)). Also ProtoRINA is tested over the [GENI](http://www.geni.net/) testbed. Next we will run ProtoRINA over the GENI testbed, to enable researchers and educators to opt-in and benefit from the RINA architecture. More components are continually being added. 
+ ProtoRINA enables the design and development of new protocols and applications, and also serves as a teaching tool for networking and distributed system graduate and undergraduate classes. ProtoRINA is tested on our Boston University campus network, and we have done some preliminary cross-debugging with two other RINA prototypes ([TRIA](http://www.trianetworksystems.com/triawww/TRIANetworkSystems.html) and [IRATI](http://irati.eu/)). Also ProtoRINA is tested over the [GENI](http://www.geni.net/) testbed. Next we will run ProtoRINA over the GENI testbed, to enable researchers and educators to opt-in and benefit from the RINA architecture. More components are continually being added. 
 
 <a name="SectionPublications"/>
 ## Publications 
