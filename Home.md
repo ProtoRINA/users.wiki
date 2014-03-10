@@ -23,6 +23,8 @@ RINA is a clean-slate internet architecture that builds on a very basic premise,
 
 <a name="SectionPublications"/>
 ## Publications 
+* Yuefeng Wang, Ibrahim Matta and Nabeel Akhtar. “Experimenting with Routing Policies Using ProtoRINA over GENI”. The Third GENI Research and Educational Experiment Workshop (GREE 2014), Atlanta, GA, March 2014. <a href="http://csr.bu.edu/rina/papers/GREE2014.pdf">[PDF]</a>
+
 * Yuefeng Wang, Flavio Esposito, and Ibrahim Matta. “Demonstrating RINA using the GENI  Testbed”. The Second GENI Research and Educational Experiment Workshop (GREE 2013), Salt Lake City, UT, March 2013. <a href="http://csr.bu.edu/rina/papers/GREE2013.pdf">[PDF]</a>
 
 * Flavio Esposito, Yuefeng Wang, Ibrahim Matta, and John Day. “Dynamic Layer Instantiation as a Service”. Demo at the 10th USENIX Symposium on Networked Systems Design and Implementation (NSDI 2013). Lombard, IL, April 2013. <a href="http://csr.bu.edu/rina/papers/NSDI2013.pdf">[PDF]</a> 
