@@ -4,6 +4,8 @@ Table of Contents |
 [RINA Overview](#SectionRINAOverview) |
 [ProtoRINA Overview](#SectionOverview) | 
 [Publications](#SectionPublications)  |
+[Posters](#SectionPosters) | 
+[Presentations](#SectionPresentations) |
 [Guide on Using ProtoRINA](#SectionGuide) | 
 [Download](#SectionDownload)  |
 [People](#SectionContact)  |
@@ -33,6 +35,30 @@ RINA is a clean-slate internet architecture that builds on a very basic premise,
 * Flavio Esposito, Yuefeng Wang, Ibrahim Matta, and John Day. “Dynamic Layer Instantiation as a Service”. Demo at the 10th USENIX Symposium on Networked Systems Design and Implementation (NSDI 2013). Lombard, IL, April 2013. <a href="http://csr.bu.edu/rina/papers/NSDI2013.pdf">[PDF]</a> 
 
 * Yuefeng Wang, Flavio Esposito, Ibrahim Matta and John Day. "Recursive InterNetworking Architecture (RINA) Boston University Prototype Programming Manual". Technical Report BUCS-TR-2013-013, Boston University, 2013. <a href="http://csr.bu.edu/rina/papers/BUCS-TR-2013-013.pdf">[PDF]</a>
+
+<a name="SectionPosters"/>
+## Posters 
+
+* Yuefeng Wang, Nabeel Akhtar and Ibrahim Matta. "Video	Streaming over ProtoRINA". The 20th GENI Engineering Conference (GEC20). Davis, CA. June, 2014. <a href="http://csr.bu.edu/rina/papers/protorina/GEC20Poster.pdf">[PDF]</a>
+
+* Yuefeng Wang, Ibrahim Matta and Nabeel Akhtar. "Experimenting with Routing Policies using ProtoRINA over GENI".  The 19th GENI Engineering Conference (GEC19). Atlanta, GA. March, 2014. <a href="http://csr.bu.edu/rina/papers/protorina/GEC19Poster.pdf>[PDF]</a>
+
+* Yuefeng Wang and Ibrahim Matta. "ProtoRINA over GENI". The 18th GENI Engineering Conference (GEC18). New York, NY. Oct, 2013. <a href="http://csr.bu.edu/rina/papers/protorina/GEC18Poster.pdf">[PDF]</a>
+
+
+<a name="SectionPresentations"/>
+## Presentations 
+
+* Nabeel Akhtar. "Video	Streaming over ProtoRINA".  Experimenter-Developer Round Table Session at the 20th GENI Engineering Conference (GEC20). Davis, CA. June, 2014. <a href="http://csr.bu.edu/rina/papers/protorina/GEC20-Akhtar.pdf">[PDF]</a>
+
+* Yuefeng Wang. "ProtoRINA over GENI".  Experimenter-Developer Round Table Session at the 19th GENI Engineering Conference (GEC19). Atlanta, GA. March, 2014. <a href="http://csr.bu.edu/rina/papers/protorina/GEC19-Wang.pdf">[PDF]</a>
+
+* Ibrahim Matta. "ProtoRINA over GENI". New GENI Shakedown Experiments Session at the 18th GENI Engineering Conference (GEC18). New York, NY. Oct, 2013. <a href="http://csr.bu.edu/rina/papers/protorina/GEC18-Matta.pdf">[PDF]</a>
+
+
+
+
+
 
 <a name="SectionGuide"/>
 ## Guide on Using ProtoRINA 
