@@ -41,7 +41,8 @@ RINA is a clean-slate internet architecture that builds on a very basic premise,
 
 * Yuefeng Wang, Nabeel Akhtar and Ibrahim Matta. "Video	Streaming over ProtoRINA". The 20th GENI Engineering Conference (GEC20). Davis, CA. June, 2014. <a href="http://csr.bu.edu/rina/papers/protorina/GEC20Poster.pdf">[PDF]</a>
 
-* Yuefeng Wang, Ibrahim Matta and Nabeel Akhtar. "Experimenting with Routing Policies using ProtoRINA over GENI".  The 19th GENI Engineering Conference (GEC19). Atlanta, GA. March, 2014. <a href="http://csr.bu.edu/rina/papers/protorina/GEC19Poster.pdf>[PDF]</a>
+* Yuefeng Wang, Ibrahim Matta and Nabeel Akhtar. "Experimenting with Routing Policies using ProtoRINA over GENI".  The 19th GENI Engineering Conference (GEC19). Atlanta, GA. March, 2014. 
+<a href="http://csr.bu.edu/rina/papers/protorina/GEC19Poster.pdf">[PDF]</a>
 
 * Yuefeng Wang and Ibrahim Matta. "ProtoRINA over GENI". The 18th GENI Engineering Conference (GEC18). New York, NY. Oct, 2013. <a href="http://csr.bu.edu/rina/papers/protorina/GEC18Poster.pdf">[PDF]</a>
 
