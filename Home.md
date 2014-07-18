@@ -26,7 +26,8 @@ RINA is a clean-slate internet architecture that builds on a very basic premise,
 <a name="SectionPublications"/>
 ## Publications 
 
-* Yuefeng Wang, Ibrahim Matta, Flavio Esposito and John Day. “Introducing ProtoRINA: A Prototype for Programming Recursive-Networking Policies.” Editorial Note at ACM SIGCOMM Computer Communication Review (July 2014 Issue of CCR). (to appear)
+* Yuefeng Wang, Ibrahim Matta, Flavio Esposito and John Day. “Introducing ProtoRINA: A Prototype for Programming Recursive-Networking Policies.” Editorial Note at ACM SIGCOMM Computer Communication Review (July 2014 Issue of CCR). <a href="http://www.sigcomm.org/sites/default/files/ccr/papers/2014/July/0000000-0000015.pdf">[PDF]</a>
+
    
 * Yuefeng Wang, Ibrahim Matta and Nabeel Akhtar. “Experimenting with Routing Policies using ProtoRINA over GENI”. The Third GENI Research and Educational Experiment Workshop (GREE 2014), Atlanta, GA, March 2014. <a href="http://csr.bu.edu/rina/papers/GREE2014.pdf">[PDF]</a>
 
