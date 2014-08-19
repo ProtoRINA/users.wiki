@@ -26,6 +26,8 @@ RINA is a clean-slate internet architecture that builds on a very basic premise,
 <a name="SectionPublications"/>
 ## Publications 
 
+* Yuefeng Wang, Nabeel Akhtar and Ibrahim Matta. “Programming Routing Policies for Video Traffic”. Workshop on Computer and Networking Experimental Research using Testbeds (CNERT 2014), co-located with ICNP 2014, Raleigh, NC, October 2014. <a href="http://csr.bu.edu/rina/papers/CNERT2014.pdf" target="_blank">[PDF]</a> 
+
 * Yuefeng Wang, Ibrahim Matta, Flavio Esposito and John Day. “Introducing ProtoRINA: A Prototype for Programming Recursive-Networking Policies.” Editorial Note at ACM SIGCOMM Computer Communication Review (July 2014 Issue of CCR). <a href="http://www.sigcomm.org/sites/default/files/ccr/papers/2014/July/0000000-0000015.pdf">[PDF]</a>
 
    
