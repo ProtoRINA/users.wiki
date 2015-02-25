@@ -81,7 +81,6 @@ The ProtoRINA code can be found [here](http://csr.bu.edu/rina/protorina/download
 * <a href="http://www.cs.bu.edu/fac/matta/">Ibrahim Matta</a>
 * <a href="http://cs-people.bu.edu/flavio/">Flavio Esposito</a>
 * <a href="http://en.wikipedia.org/wiki/John_Day_(computer_scientist)">John Day</a> 
-* <a href="http://cs-people.bu.edu/nabeel/">Nabeel Akhtar</a> 
 
 <a name="SectionContact"/>
 ## Contact
