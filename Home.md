@@ -44,6 +44,8 @@ RINA is a clean-slate internet architecture that builds on a very basic premise,
 <a name="SectionPosters"/>
 ## Posters 
 
+* Nabeel Akhtar, Ibrahim Matta and Yuefeng Wang. "Managing NFV using SDN and Control Theory". The Network Innovators Community Event (GENI NICE) 2015. San Francisco, CA. Nov, 2015. <a href="http://csr.bu.edu/rina/papers/protorina/NICEPoster.pdf">[PDF]</a>
+
 * Yuefeng Wang, Ibrahim Matta and Nabeel Akhtar. "Application-Driven Network Management using ProtoRINA". The 22nd GENI Engineering Conference (GEC22). Washington, DC. March, 2015. <a href="http://csr.bu.edu/rina/papers/protorina/GEC22Poster.pdf">[PDF]</a>
 
 * Yuefeng Wang, Ibrahim Matta and Nabeel Akhtar. "Network Functions Virtualization using ProtoRINA". The 21st GENI Engineering Conference (GEC21). Bloomington, IN. Oct, 2014. <a href="http://csr.bu.edu/rina/papers/protorina/GEC21Poster.pdf">[PDF]</a>
@@ -58,6 +60,8 @@ RINA is a clean-slate internet architecture that builds on a very basic premise,
 
 <a name="SectionPresentations"/>
 ## Presentations 
+
+* Nabeel Akhtar. "Using GENI to Bridge the Gap between Computer Networking Theory and Practice". The Network Innovators Community Event (GENI NICE) 2015. San Francisco, CA. Nov, 2015. <a href="http://csr.bu.edu/rina/papers/protorina/NICE-Education.pdf">[PDF]</a>
 
 * Nabeel Akhtar. "Video	Streaming over ProtoRINA".  Experimenter-Developer Round Table Session at the 20th GENI Engineering Conference (GEC20). Davis, CA. June, 2014. <a href="http://csr.bu.edu/rina/papers/protorina/GEC20-Akhtar.pdf">[PDF]</a>
 
