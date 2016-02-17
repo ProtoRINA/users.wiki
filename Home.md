@@ -26,7 +26,11 @@ RINA is a clean-slate internet architecture that builds on a very basic premise,
 <a name="SectionPublications"/>
 ## Publications 
 
-* Yuefeng Wang, Ibrahim Matta and Nabeel Akhtar. “Application-Driven Network Management with ProtoRINA”. Technical Report BUCS-TR-2015-003. Boston University. March 2015. <a href="http://csr.bu.edu/rina/papers/BUCS-TR-2015-003.pdf" target="_blank">[PDF]</a> 
+* Yuefeng Wang, Ibrahim Matta and Nabeel Akhtar. “Application-Driven Network Management with ProtoRINA”. IEEE/IFIP Network Operations and Management Symposium (NOMS 2016), Istanbul, Turkey, April 2016. (To appear) <a href="http://csr.bu.edu/rina/papers/BUCS-TR-2015-003.pdf" target="_blank">[Technical Report]</a> 
+
+* Nabeel Akhtar, Ibrahim Matta and Yuefeng Wang. "Managing NFV using SDN and Control Theory". IEEE/IFIP International Workshop on Management of the Future Internet (ManFI 2016), co-located with NOMS 2016, Istanbul, Turkey, April 2016. (To appear) <a href="http://csr.bu.edu/rina/papers/BUCS-TR-2015-013.pdf" target="_blank"> [Technical Report]</a>  <a href="http://csr.bu.edu/rina/papers/NOMS2016Demo.pdf" target="_blank"> [Demo at NOMS 2016] </a> 
+
+* Yuefeng Wang and Ibrahim Matta. "A Recursive Approach to Network Management". Technical Report BUCS-TR-2015-014, Boston University, December 2015. <a href="http://csr.bu.edu/rina/papers/BUCS-TR-2015-014.pdf" target="_blank">[PDF]</a> 
 
 * Yuefeng Wang, Nabeel Akhtar and Ibrahim Matta. “Programming Routing Policies for Video Traffic”. Workshop on Computer and Networking Experimental Research using Testbeds (CNERT 2014), co-located with ICNP 2014, Raleigh, NC, October 2014. <a href="http://csr.bu.edu/rina/papers/CNERT2014.pdf" target="_blank">[PDF]</a> 
 
@@ -89,6 +93,7 @@ The ProtoRINA code can be found [here](http://csr.bu.edu/rina/protorina/download
 * <a href="http://www.cs.bu.edu/fac/matta/">Ibrahim Matta</a>
 * <a href="http://cs-people.bu.edu/flavio/">Flavio Esposito</a>
 * <a href="http://en.wikipedia.org/wiki/John_Day_(computer_scientist)">John Day</a> 
+* <a href="http://cs-people.bu.edu/nabeel/">Nabeel Akhtar</a>
 
 <a name="SectionContact"/>
 ## Contact
