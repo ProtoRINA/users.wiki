@@ -12,18 +12,22 @@ Table of Contents |
 [Contact](#SectionContact) | 
 
 <a name="Section0"/>
+
 ## ProtoRINA Version 1.0
 ProtoRINA is a Boston University's prototype of the Recursive InterNetworking Architecture (RINA). ProtoRINA (version 1.0) was released in Oct 2013. 
 
 <a name="SectionRINAOverview"/>
+
 ## RINA Overview
 RINA is a clean-slate internet architecture that builds on a very basic premise, yet fresh perspective that networking is not a layered set of different functions but rather a single layer of distributed Inter-Process Communication (IPC) that repeats over different scopes---i.e., same functions / mechanisms but policies are tuned to operate over different ranges of the performance space (e.g., capacity, delay, loss). Specifically, a scope defines a Distributed IPC Facility (DIF) comprised of the set of IPC processes, running on different machines, that collaboratively provide a set of well-defined flow services to upper application processes. Application (user) processes can themselves be IPC processes of an upper DIF that is providing services over a wider scope. See [RINA website](http://csr.bu.edu/rina/) for more details.
 
 <a name="SectionOverview"/>
+
 ## ProtoRINA Overview
  ProtoRINA enables the design and development of new protocols and applications, and also serves as a teaching tool for networking and distributed system graduate and undergraduate classes. ProtoRINA is tested on our Boston University campus network, and we have done some preliminary cross-debugging with two other RINA prototypes ([TRIA](http://www.trianetworksystems.com/triawww/TRIANetworkSystems.html) and [IRATI](http://irati.eu/)). Also ProtoRINA is tested over the [GENI](http://www.geni.net/) testbed. Next we will run ProtoRINA over the GENI testbed, to enable researchers and educators to opt-in and benefit from the RINA architecture. More components are continually being added. 
 
 <a name="SectionPublications"/>
+
 ## Publications 
 
 * Yuefeng Wang, Ibrahim Matta and Nabeel Akhtar. “Application-Driven Network Management with ProtoRINA”. IEEE/IFIP Network Operations and Management Symposium (NOMS 2016), Istanbul, Turkey, April 2016. (To appear) <a href="http://csr.bu.edu/rina/papers/BUCS-TR-2015-003.pdf" target="_blank">[Technical Report]</a> 
@@ -44,6 +48,7 @@ RINA is a clean-slate internet architecture that builds on a very basic premise,
 * Yuefeng Wang, Flavio Esposito, Ibrahim Matta and John Day. "Recursive InterNetworking Architecture (RINA) Boston University Prototype Programming Manual". Technical Report BUCS-TR-2013-013, Boston University, 2013. <a href="http://csr.bu.edu/rina/papers/BUCS-TR-2013-013.pdf">[PDF]</a>
 
 <a name="SectionPosters"/>
+
 ## Posters 
 
 * Nabeel Akhtar, Ibrahim Matta and Yuefeng Wang. "Managing NFV using SDN and Control Theory". The Network Innovators Community Event (GENI NICE) 2015. San Francisco, CA. Nov, 2015. <a href="http://csr.bu.edu/rina/papers/protorina/NICEPoster.pdf">[PDF]</a>
@@ -61,6 +66,7 @@ RINA is a clean-slate internet architecture that builds on a very basic premise,
 
 
 <a name="SectionPresentations"/>
+
 ## Presentations 
 
 * Nabeel Akhtar. "Using GENI to Bridge the Gap between Computer Networking Theory and Practice". The Network Innovators Community Event (GENI NICE) 2015. San Francisco, CA. Nov, 2015. <a href="http://csr.bu.edu/rina/papers/protorina/NICE-Education.pdf">[PDF]</a>
@@ -77,15 +83,18 @@ RINA is a clean-slate internet architecture that builds on a very basic premise,
 
 
 <a name="SectionGuide"/>
+
 ## Guide on Using ProtoRINA 
 The ProtoRINA manual can be found [here](http://csr.bu.edu/rina/papers/BUCS-TR-2013-013.pdf).
 
 <a name="SectionDownload"/>
+
 ## Download 
 The ProtoRINA code can be found [here](http://csr.bu.edu/rina/protorina/download.html).
 
 
 <a name="SectionPeople"/>
+
 ## People 
 * <a href="http://cs-people.bu.edu/wyf/">Yuefeng Wang</a>
 * <a href="http://www.cs.bu.edu/fac/matta/">Ibrahim Matta</a>
@@ -94,6 +103,7 @@ The ProtoRINA code can be found [here](http://csr.bu.edu/rina/protorina/download
 * <a href="http://cs-people.bu.edu/nabeel/">Nabeel Akhtar</a>
 
 <a name="SectionContact"/>
+
 ## Contact
 
 * For support and general questions about ProtoRINA, please contact the ProtoRINA team at protorina-developers@cs.bu.edu. 
