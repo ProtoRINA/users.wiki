@@ -1,5 +1,6 @@
 Table of Contents |
 ----|
+[ProtoRINA Version 2.0](#Section2.0) |
 [ProtoRINA Version 1.0](#Section0) | 
 [RINA Overview](#SectionRINAOverview) |
 [ProtoRINA Overview](#SectionOverview) | 
@@ -7,9 +8,15 @@ Table of Contents |
 [Posters](#SectionPosters) | 
 [Presentations](#SectionPresentations) |
 [Guide on Using ProtoRINA](#SectionGuide) | 
-[Download](#SectionDownload)  |
 [People](#SectionContact)  |
 [Contact](#SectionContact) | 
+
+
+<a name="Section2.0"/>
+
+## ProtoRINA Version 2.0
+ProtoRINA (version 2.0) is now available, and can be found at <a href="http://csr.bu.edu/rina/protorina/2.0/">here</a>.
+
 
 <a name="Section0"/>
 
@@ -84,13 +91,9 @@ RINA is a clean-slate internet architecture that builds on a very basic premise,
 
 <a name="SectionGuide"/>
 
-## Guide on Using ProtoRINA 
+## Guide on Using ProtoRINA (version 1.0)
 The ProtoRINA manual can be found [here](http://csr.bu.edu/rina/papers/BUCS-TR-2013-013.pdf).
 
-<a name="SectionDownload"/>
-
-## Download 
-The ProtoRINA code can be found [here](http://csr.bu.edu/rina/protorina/download.html).
 
 
 <a name="SectionPeople"/>
