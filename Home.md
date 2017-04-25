@@ -15,7 +15,7 @@ Table of Contents |
 <a name="Section2.0"/>
 
 ## ProtoRINA Version 2.0
-ProtoRINA (version 2.0) is now available, and can be found at <a href="http://csr.bu.edu/rina/protorina/2.0/">here</a>.
+ProtoRINA (version 2.0) is now available, and details can be found <a href="http://csr.bu.edu/rina/protorina/2.0/">here</a>. This wiki page will not be maintained anymore, and please use the new version. 
 
 
 <a name="Section0"/>
